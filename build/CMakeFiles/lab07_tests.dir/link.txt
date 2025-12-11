@@ -1,0 +1,1 @@
+/usr/bin/c++  -arch arm64 -Wl,-search_paths_first -Wl,-headerpad_max_install_names CMakeFiles/lab07_tests.dir/tests/test_lab07.cpp.o CMakeFiles/lab07_tests.dir/src/npc.cpp.o -o lab07_tests  /opt/homebrew/lib/libgtest.a /opt/homebrew/lib/libgtest_main.a -lpthread /opt/homebrew/lib/libgtest.a

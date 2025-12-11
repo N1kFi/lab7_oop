@@ -1,0 +1,5 @@
+/Users/n1kfil/Documents/LAB-OOP/lab_07/build/CMakeFiles/lab07.dir
+/Users/n1kfil/Documents/LAB-OOP/lab_07/build/CMakeFiles/lab07_tests.dir
+/Users/n1kfil/Documents/LAB-OOP/lab_07/build/CMakeFiles/test.dir
+/Users/n1kfil/Documents/LAB-OOP/lab_07/build/CMakeFiles/edit_cache.dir
+/Users/n1kfil/Documents/LAB-OOP/lab_07/build/CMakeFiles/rebuild_cache.dir
